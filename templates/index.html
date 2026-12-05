@@ -1,0 +1,435 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Sanjai PT | AI & Data Science Portfolio</title>
+
+    <meta name="description"
+        content="Portfolio of Sanjai PT, an AI and Data Science student interested in Python, Artificial Intelligence and software development.">
+
+    <link rel="stylesheet"
+        href="{{ url_for('static', filename='css/style.css') }}">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+    <header>
+        <nav>
+            <a href="#home" class="logo">SANJAI PT<span>.</span></a>
+
+            <div class="nav-links">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#education">Education</a>
+                <a href="#skills">Skills</a>
+                <a href="#projects">Projects</a>
+                <a href="#certificates">Certificates</a>
+                <a href="#contact">Contact</a>
+            </div>
+        </nav>
+    </header>
+
+
+    <!-- HOME SECTION -->
+    <section class="home" id="home">
+
+        <div class="home-content">
+
+            <h3>Hello, I'm</h3>
+
+            <h1>SANJAI PT</h1>
+
+            <h2>AI & Data Science Student</h2>
+
+            <p class="typing-line">
+                <span id="typing-text"></span>
+                <span class="typing-cursor">|</span>
+            </p>
+
+            <p>
+                Passionate about Artificial Intelligence, Data Science
+                and software development. I enjoy transforming ideas
+                into practical technology solutions and continuously
+                exploring new technologies.
+            </p>
+
+            <div class="home-buttons">
+                <a href="#projects" class="btn">Explore Projects</a>
+                <a href="#contact" class="btn">Let's Connect</a>
+            </div>
+
+            <div class="social-links">
+                <a href="https://github.com/Sanjai-333"
+                    target="_blank" rel="noopener noreferrer">GitHub</a>
+
+                <a href="https://www.linkedin.com/in/sanjai-p-t-97133237a/"
+                    target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            </div>
+
+        </div>
+
+        <div class="home-img">
+            <img src="{{ url_for('static', filename='assets/profile.jpg') }}"
+                alt="Sanjai PT profile photo">
+        </div>
+
+    </section>
+
+
+    <!-- ABOUT SECTION -->
+    <section class="about" id="about">
+
+        <h2>About <span>Me</span></h2>
+
+        <div class="about-content">
+
+            <p>
+                I am Sanjai PT, a second-year B.Tech student
+                specializing in Artificial Intelligence and
+                Data Science at Dr. N.G.P. Institute of Technology,
+                Coimbatore.
+            </p>
+
+            <p>
+                I am interested in developing innovative software
+                applications and exploring how AI and technology
+                can solve real-world problems.
+            </p>
+
+            <p>
+                I enjoy learning new programming technologies,
+                developing projects and improving my technical
+                and problem-solving skills.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- EDUCATION SECTION -->
+    <section class="education" id="education">
+
+        <h2>My <span>Education</span></h2>
+
+        <div class="education-container">
+
+            <div class="education-card">
+
+                <h3>B.Tech – Artificial Intelligence
+                    and Data Science</h3>
+
+                <h4>Dr. N.G.P. Institute of Technology</h4>
+
+                <p>Coimbatore, Tamil Nadu</p>
+
+                <p>Currently pursuing 2nd Year</p>
+
+                <div class="cgpa">
+                    CGPA: <strong>8.5</strong>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- SKILLS SECTION -->
+    <section class="skills" id="skills">
+
+        <h2>My <span>Skills</span></h2>
+
+        <div class="skills-container">
+
+            <div class="skill-card">
+                <h3>Python</h3>
+                <p>Programming</p>
+            </div>
+
+            <div class="skill-card">
+                <h3>C</h3>
+                <p>Programming</p>
+            </div>
+
+            <div class="skill-card">
+                <h3>R</h3>
+                <p>Data Analysis</p>
+            </div>
+
+            <div class="skill-card">
+                <h3>MATLAB</h3>
+                <p>Technical Computing</p>
+            </div>
+
+            <div class="skill-card">
+                <h3>Artificial Intelligence</h3>
+                <p>Core Concept</p>
+            </div>
+
+            <div class="skill-card">
+                <h3>Data Science</h3>
+                <p>Core Concept</p>
+            </div>
+
+            <div class="skill-card">
+                <h3>MS Office</h3>
+                <p>Word, Excel, PowerPoint</p>
+            </div>
+
+            <div class="skill-card">
+                <h3>AI Tools</h3>
+                <p>AI-assisted Productivity</p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- PROJECTS SECTION -->
+    <section class="projects" id="projects">
+
+        <h2>My <span>Projects</span></h2>
+
+        <div class="projects-container">
+
+            <div class="project-card">
+                <h3>TravelSOS</h3>
+                <p>
+                    A vehicle breakdown assistance and decision
+                    support system designed to help users find
+                    nearby mechanic services.
+                </p>
+                <span>R | API | Web Development</span>
+            </div>
+
+            <div class="project-card">
+                <h3>BloodBridge AI</h3>
+                <p>
+                    A blood donation management application
+                    connecting blood donors with people
+                    searching for blood.
+                </p>
+                <span>Python | Flask | MongoDB</span>
+            </div>
+
+            <div class="project-card">
+                <h3>FactoryFlow</h3>
+                <p>
+                    A smart manufacturing and maintenance
+                    management system for organizing production,
+                    machines and inventory.
+                </p>
+                <span>Python | Flask | PostgreSQL</span>
+            </div>
+
+            <div class="project-card">
+                <h3>Smart Predictive Maintenance</h3>
+                <p>
+                    A predictive maintenance application that
+                    analyzes machine parameters to estimate
+                    potential failure risks.
+                </p>
+                <span>R | Shiny | Data Analysis</span>
+            </div>
+
+            <div class="project-card">
+                <h3>Personal Expense Tracker</h3>
+                <p>
+                    An application concept for recording,
+                    organizing and tracking personal expenses.
+                </p>
+                <span>Programming | Data Management</span>
+            </div>
+
+            <div class="project-card">
+                <h3>BookWise</h3>
+                <p>
+                    A smart book price comparison and
+                    recommendation system that helps users
+                    compare book purchasing options.
+                </p>
+                <span>R | Shiny | Data Analysis</span>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- CERTIFICATES SECTION -->
+    <section class="certificates" id="certificates">
+
+        <h2>My <span>Certifications</span></h2>
+
+        <div class="certificates-container">
+
+            <div class="certificate-card">
+                <h3>NPTEL</h3>
+                <p>Problem Solving Through Programming in C</p>
+            </div>
+
+            <div class="certificate-card">
+                <h3>NPTEL</h3>
+                <p>Enhancing Soft Skills and Personality</p>
+            </div>
+
+            <div class="certificate-card">
+                <h3>Infosys Springboard</h3>
+                <p>Basics of Python</p>
+            </div>
+
+            <div class="certificate-card">
+                <h3>MathWorks</h3>
+                <p>MATLAB Certification</p>
+            </div>
+
+            <div class="certificate-card">
+                <h3>Introduction to R Programming</h3>
+                <p>R Programming Certificate</p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- WORKSHOPS SECTION -->
+    <section class="workshops" id="workshops">
+
+        <h2>Workshops & <span>Events</span></h2>
+
+        <div class="workshops-container">
+
+            <div class="certificate-card">
+                <h3>Agentic AI Workshop</h3>
+                <p>Automate Your Work Using Agentic AI</p>
+                <p>Kumaraguru College of Technology</p>
+            </div>
+
+            <div class="certificate-card">
+                <h3>Hackothan – CodeCortex 3.0</h3>
+                <p>Vellore Institute of Technology</p>
+            </div>
+
+            <div class="certificate-card">
+                <h3>INNOKACK 26</h3>
+                <p>Erode Sengunthar Engineering College</p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- CONTACT SECTION -->
+    <section class="contact" id="contact">
+
+        <h2>Contact <span>Me</span></h2>
+
+        <p class="contact-description">
+            Have a project idea or want to connect?
+            Feel free to send me a message!
+        </p>
+
+        <form class="contact-form" id="contact-form">
+
+            <input
+                type="text"
+                name="name"
+                placeholder="Your Name"
+                maxlength="100"
+                required>
+
+            <input
+                type="email"
+                name="email"
+                placeholder="Your Email"
+                maxlength="254"
+                required>
+
+            <input
+                type="text"
+                name="subject"
+                placeholder="Subject"
+                maxlength="150"
+                required>
+
+            <textarea
+                name="message"
+                placeholder="Write your message..."
+                rows="6"
+                maxlength="3000"
+                required></textarea>
+
+            <!-- Hidden spam protection field -->
+            <div style="display:none;" aria-hidden="true">
+                <input
+                    type="text"
+                    name="website"
+                    tabindex="-1"
+                    autocomplete="off">
+            </div>
+
+            <button type="submit" id="send-btn">
+                Send Message
+            </button>
+
+            <p id="form-status" role="status" aria-live="polite"></p>
+
+        </form>
+
+        <div class="contact-socials">
+
+            <a href="https://github.com/Sanjai-333"
+                target="_blank" rel="noopener noreferrer">GitHub</a>
+
+            <a href="https://www.linkedin.com/in/sanjai-p-t-97133237a/"
+                target="_blank" rel="noopener noreferrer">LinkedIn</a>
+
+            <p>Coimbatore, Tamil Nadu, India</p>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer>
+
+        <p>
+            © <span id="year"></span> SANJAI PT.
+            All Rights Reserved.
+        </p>
+
+        <p>Designed with creativity and technology.</p>
+
+    </footer>
+
+
+    <!-- BACK TO TOP BUTTON -->
+    <button
+        id="back-to-top"
+        aria-label="Back to top">
+        ↑
+    </button>
+
+
+    <!-- JAVASCRIPT -->
+    <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+
+</body>
+</html>
